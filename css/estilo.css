@@ -1,0 +1,89 @@
+:root{--v:#5dff3b;--m:#a9bfab;color-scheme:dark}*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:#020503;color:#f3fff0;font:1rem/1.6 "Exo 2",sans-serif}h1,h2,h3,nav b,.btn{font-family:"Chakra Petch",sans-serif}
+nav{position:sticky;top:0;z-index:3;display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;padding:14px 5%;background:#020503e6;border-bottom:1px solid #5dff3b44}
+nav b{color:var(--v)}#enlaces{display:flex;flex-wrap:wrap;gap:18px}a{color:var(--m);text-decoration:none}a:hover{color:var(--v)}#menu{display:none}
+header,section{padding:80px 5%;scroll-margin-top:50px}header{min-height:92vh;display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:30px;background:url(../img/fondos/hero.svg) center/cover}
+#omnitrix{background:url(../img/fondos/omnitrix.svg) center/cover}#alienigenas,#videojuegos{background:url(../img/fondos/archivo.svg) center/cover}
+h1{font-size:clamp(3rem,9vw,8rem);line-height:.9;text-shadow:0 0 40px #5dff3b77}h1 span{display:block;font-size:.65em;color:var(--v)}h2{font-size:clamp(2rem,5vw,3.5rem);margin-bottom:14px}p{max-width:42em;color:var(--m);margin-bottom:24px}h3{color:var(--v)}
+.btn{display:inline-block;background:var(--v);color:#021004;border:1px solid var(--v);padding:12px 24px;font-weight:700;cursor:pointer;margin:4px 0;transition:.25s}.btn:hover{box-shadow:0 0 22px var(--v);color:#021004}.alt{background:#06210d;color:#fff}.alt:hover{color:#fff}
+.foto{position:relative;width:min(100%,460px);aspect-ratio:1;justify-self:center;display:grid;place-items:center}
+img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.nucleo{width:80%;aspect-ratio:1;border-radius:50%;border:3px dashed var(--v);background:radial-gradient(circle,#fff,var(--v) 15%,#0c7a2b 35%,transparent 65%);animation:giro 25s linear infinite}
+@keyframes giro{to{transform:rotate(360deg)}}
+.panel{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;margin-bottom:50px}
+#dial{position:relative;width:min(100%,430px);aspect-ratio:1;margin:auto;border:2px dashed var(--v);border-radius:50%;box-shadow:inset 0 0 60px #5dff3b55}
+#dial button{position:absolute;transform:translate(-50%,-50%);width:88px;padding:7px 2px;background:#06210d;color:#fff;border:1px solid var(--v);font-size:.72rem;cursor:pointer}#dial button.on{background:var(--v);color:#000}
+#centro{position:absolute;inset:32%;display:grid;place-items:center;text-align:center;border-radius:50%;background:#0c7a2b;font-weight:700}
+.pulso{animation:pulso .5s}@keyframes pulso{50%{box-shadow:0 0 70px var(--v);transform:scale(1.1)}}
+.rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.carta,#ficha{background:#06120aee;border:1px solid #5dff3b44;padding:18px;text-align:left;color:inherit;font:inherit}.carta{cursor:pointer;transition:.25s}.carta:hover,.carta:focus-visible{transform:translateY(-6px);border-color:var(--v)}
+.hueco{position:relative;display:block;height:150px;margin-bottom:12px;background:repeating-linear-gradient(45deg,#0a2412 0 8px,#06170b 8px 16px)}
+input{width:100%;max-width:420px;padding:12px;margin-bottom:24px;background:#06120a;color:#fff;border:1px solid var(--v)}
+ol{list-style:none;border-left:2px solid var(--v)}li{padding:0 0 28px 24px}
+dialog{margin:auto;width:min(92%,520px);background:#06120a;color:#fff;border:1px solid var(--v);padding:24px}dialog::backdrop{background:#000c}
+footer{padding:30px;text-align:center;color:var(--m)}
+.oculto{opacity:0;translate:0 30px}.rejilla,ol,.panel{transition:.7s}
+@media(max-width:800px){header,.panel{grid-template-columns:1fr}#menu{display:block}#enlaces{display:none;width:100%;flex-direction:column}#enlaces.on{display:flex}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+#intro{position:fixed;inset:0;z-index:10;background:#000;transition:opacity .6s}#intro.fuera{opacity:0}#iv{width:100%;height:100%;object-fit:contain}#intro div{position:absolute;right:24px;bottom:32px}
+.hueco::before{content:attr(data-ico);position:absolute;inset:0;display:grid;place-items:center;font-size:3rem;filter:drop-shadow(0 0 12px var(--v))}
+#omni{text-align:center}#ov{width:min(100%,380px);aspect-ratio:1;object-fit:cover;border-radius:50%;border:3px solid var(--v);box-shadow:0 0 50px #5dff3b66}.mandos{display:flex;gap:12px;justify-content:center}#omni small{color:var(--m)}
+#tira{display:flex;gap:10px;overflow-x:auto;padding-bottom:12px;margin-bottom:40px}#tira button{flex:0 0 110px;background:#06120a;color:#fff;border:1px solid #5dff3b44;padding:6px;cursor:pointer}#tira button.on{border-color:var(--v);box-shadow:0 0 16px var(--v)}#tira .hueco{height:96px;margin-bottom:4px}
+#cronologia{background:radial-gradient(circle at 50% 30%,#0c3a18,transparent 60%)}
+#linea{border:0;position:relative;max-width:1000px;margin:40px auto 0}#linea::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:3px;background:linear-gradient(transparent,var(--v),transparent);box-shadow:0 0 18px var(--v)}
+#linea li{position:relative;width:50%;padding:0 40px 36px 0}#linea li:nth-child(even){margin-left:50%;padding:0 0 36px 40px}
+#linea li::after{content:"";position:absolute;top:24px;right:-10px;width:20px;height:20px;border-radius:50%;background:var(--v);box-shadow:0 0 0 6px #5dff3b33}#linea li:nth-child(even)::after{right:auto;left:-10px}
+#linea article{background:#06120a;border:1px solid #5dff3b55;padding:16px}#linea p{margin:0}#linea small{color:var(--m)}
+@media(max-width:700px){#linea::before{left:8px}#linea li,#linea li:nth-child(even){width:100%;margin:0;padding:0 0 28px 34px}#linea li::after,#linea li:nth-child(even)::after{left:-1px;right:auto}}
+
+header{background:linear-gradient(90deg,#020503 25%,#02050399),url(../img/fondo-omnitrix.jpg) center/cover}
+#dial-giro{border-radius:50%;box-shadow:0 0 70px #5dff3b88;animation:giro 8s linear infinite}
+#ficha{border:0;background:none;padding:0;text-align:center}
+#ficha .hueco{height:520px;background:none}#ficha .hueco img{object-fit:contain;-webkit-mask-image:radial-gradient(closest-side,#000 75%,transparent);mask-image:radial-gradient(closest-side,#000 75%,transparent)}#ficha .hueco:has(img)::before{display:none}
+#ficha p{margin-inline:auto}#ficha h3{font-size:2rem}
+#aliens .hueco,#modal .hueco{height:260px}#aliens .hueco img,#modal .hueco img,#tira img{object-fit:contain}
+nav{top:10px;margin:0 3%;padding:12px 24px;border:1px solid #5dff3b66;border-radius:40px;background:#04100ad9;backdrop-filter:blur(12px);box-shadow:0 8px 30px #000a,0 0 20px #5dff3b33;align-items:center;margin-bottom:-70px}
+.logo{font:700 1.2rem "Chakra Petch",sans-serif;color:var(--v)}#enlaces{align-items:center;gap:8px}
+#enlaces>a,.grupo>button{background:none;border:0;color:#f3fff0;font:600 .95rem "Exo 2",sans-serif;padding:8px 16px;border-radius:30px;cursor:pointer}
+#enlaces>a:hover,.grupo:hover>button,#enlaces>a.actual,.grupo.actual>button{background:var(--v);color:#021004}
+.grupo{position:relative}.sub{position:absolute;right:0;top:100%;padding:10px;width:240px;background:#06140bf7;border:1px solid var(--v);border-radius:16px;box-shadow:0 14px 40px #000c;visibility:hidden;opacity:0;translate:0 10px;transition:.25s}
+.grupo:hover .sub,.grupo:focus-within .sub,.grupo.abierto .sub{visibility:visible;opacity:1;translate:0 0}
+.sub a{display:block;padding:10px 14px;border-radius:10px;color:#fff}.sub a small{display:block;color:var(--m)}.sub a:hover,.sub a.actual{background:#5dff3b22;color:var(--v)}
+@media(max-width:800px){nav{border-radius:20px}#enlaces{align-items:stretch}.sub{position:static;width:100%;display:none;translate:none}.grupo.abierto .sub,.grupo:focus-within .sub{display:block}.grupo:hover:not(.abierto):not(:focus-within) .sub{display:none}.grupo>button{width:100%;text-align:left}#ficha .hueco{height:380px}}
+
+#ov{position:static;height:auto;cursor:pointer}
+#ov.girar{animation:cambio .45s ease-out}@keyframes cambio{from{rotate:-90deg;scale:.9;filter:brightness(1.8)}}
+#ov.destello{animation:destello .9s}@keyframes destello{40%{rotate:180deg;scale:1.12;filter:brightness(3);box-shadow:0 0 120px var(--v)}to{rotate:360deg}}
+
+.hueco:has(img)::before{display:none}
+#gente .hueco img{object-position:top}
+#pelis .hueco,#juegos .hueco{height:300px;background:#030a05}#pelis .hueco img,#juegos .hueco img{object-fit:contain}
+
+.etq{display:block;font:600 .75rem "Chakra Petch",sans-serif;letter-spacing:.25em;color:var(--v);margin-bottom:10px}
+.etq::after{content:"";display:inline-block;width:60px;height:1px;background:var(--v);vertical-align:middle;margin-left:14px}
+#series,#peliculas,#videojuegos{padding-block:90px}#peliculas{background:radial-gradient(ellipse at 50% 0,#0d3a1a,transparent 60%),#020503}
+.anios{color:var(--m);font:500 1rem "Chakra Petch",sans-serif;margin:0 0 6px}
+#serieVisor{display:grid;grid-template-columns:1.25fr 1fr;min-height:430px;border:1px solid #5dff3b55;background:#04100a;overflow:hidden;box-shadow:0 0 60px #5dff3b22;clip-path:polygon(0 0,calc(100% - 30px) 0,100% 30px,100% 100%,30px 100%,0 calc(100% - 30px))}
+.portada{position:relative;background:linear-gradient(90deg,transparent 55%,#04100a),linear-gradient(transparent 55%,#04100aee),var(--img) center/cover}
+.num{position:absolute;left:26px;bottom:6px;font:700 clamp(5rem,12vw,9rem)/1 "Chakra Petch",sans-serif;color:transparent;-webkit-text-stroke:2px var(--v);opacity:.9}
+.datos{padding:44px 40px;align-self:center}.datos h3{font-size:clamp(2rem,4vw,3rem);line-height:1.05}.datos p{margin-bottom:0}
+.stats{display:flex;gap:36px;margin:22px 0}.stats b{display:block;font:700 3.2rem/1 "Chakra Petch",sans-serif;color:#fff;text-shadow:0 0 20px var(--v)}.stats div{color:var(--m);font-size:.85rem;text-transform:uppercase;letter-spacing:.1em}
+.cambio .portada{animation:entra .6s}.cambio .datos{animation:entra2 .6s}@keyframes entra{from{opacity:0;scale:1.06}}@keyframes entra2{from{opacity:0;translate:30px 0}}
+#serieTabs{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:18px}
+#serieTabs button{background:#06120a;color:#fff;border:0;border-top:3px solid #5dff3b33;padding:14px 10px;text-align:left;font:600 .95rem "Chakra Petch",sans-serif;cursor:pointer;transition:.3s}
+#serieTabs small{display:block;color:var(--m);font:400 .75rem "Exo 2",sans-serif}#serieTabs button:hover{background:#0b2a12}#serieTabs button.on{border-color:var(--v);background:linear-gradient(#5dff3b22,#06120a);box-shadow:0 -10px 30px #5dff3b22}
+.flechas{display:flex;gap:10px;justify-content:flex-end;margin-bottom:-6px}
+#pelis{display:flex;gap:26px;overflow-x:auto;scroll-snap-type:x mandatory;padding:26px 6px 34px;scrollbar-color:var(--v) #06120a}
+.film,.juego{background:none;border:0;color:inherit;text-align:left;font:inherit;cursor:pointer}.film{flex:0 0 250px;scroll-snap-align:start}
+.cartel{display:block;position:relative;aspect-ratio:2/3;overflow:hidden;background:#06120a;border:1px solid #5dff3b44;margin-bottom:14px;transition:.35s}
+.juego .cartel{aspect-ratio:3/4}.cartel::before{content:"";position:absolute;inset:-14px;background:var(--img) center/cover;filter:blur(16px) brightness(.5)}
+.cartel img{position:relative;z-index:1;object-fit:contain}.cartel:not(:has(img))::after{content:attr(data-ico);position:absolute;inset:0;display:grid;place-items:center;font-size:3.5rem;z-index:1}
+.film:hover .cartel,.juego:hover .cartel,.film:focus-visible .cartel,.juego:focus-visible .cartel{transform:translateY(-8px);border-color:var(--v);box-shadow:0 24px 40px #000,0 0 34px #5dff3b66}
+.chip,.pills span{display:inline-block;font:600 .7rem "Chakra Petch",sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--v);border:1px solid #5dff3b66;padding:3px 9px;border-radius:20px;margin:0 6px 6px 0}
+.film h3,.juego h3{font-size:1.15rem;color:#fff;margin-bottom:2px}.film small,.juego small{color:var(--m)}
+#jstats{margin-bottom:18px}.filtros{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.filtros button{background:#06120a;color:#fff;border:1px solid #5dff3b55;padding:9px 20px;border-radius:30px;font:600 .9rem "Chakra Petch",sans-serif;cursor:pointer;transition:.25s}.filtros button.on,.filtros button:hover{background:var(--v);color:#021004}
+#juegos{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:30px 24px}.juego[hidden]{display:none}.juego .pills{margin-top:8px;display:block}
+dialog:has(.det){width:min(94%,860px)}.det{display:grid;grid-template-columns:280px 1fr;gap:30px;align-items:start}.det .cartel{margin:0}.det h3{font-size:2rem}.det p:last-child{margin-top:12px}
+@media(max-width:800px){#serieVisor{grid-template-columns:1fr}.portada{min-height:240px}.datos{padding:26px 22px}#serieTabs{grid-template-columns:repeat(2,1fr)}.det{grid-template-columns:1fr}.film{flex-basis:200px}}

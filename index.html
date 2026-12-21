@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>BEN 10 Universe</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Exo+2:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+    <div id="intro"><video id="iv" src="video/intro.mp4" autoplay muted playsinline></video>
+        <div><button class="btn alt" id="son">Activar sonido</button> <button class="btn" id="saltar">Saltar intro
+                ⏭</button></div>
+    </div>
+    <nav><a class="logo" href="#inicio">BEN 10 Universe</a><button id="menu" aria-expanded="false">☰ Menú</button>
+        <div id="enlaces"><a href="#inicio">Inicio</a>
+            <div class="grupo"><button type="button">Omnitrix ▾</button>
+                <div class="sub"><a href="#omnitrix">Selector<small>Cambia de alienígena</small></a><a
+                        href="#versiones">Versiones<small>Cinco modelos</small></a></div>
+            </div>
+            <div class="grupo"><button type="button">Universo ▾</button>
+                <div class="sub"><a href="#alienigenas">Alienígenas<small>Base de datos</small></a><a
+                        href="#personajes">Personajes<small>Aliados y villanos</small></a><a
+                        href="#cronologia">Cronología<small>La historia en orden</small></a></div>
+            </div>
+            <div class="grupo"><button type="button">Multimedia ▾</button>
+                <div class="sub"><a href="#series">Series<small>Todas las etapas</small></a><a
+                        href="#peliculas">Películas<small>Y especiales</small></a><a
+                        href="#videojuegos">Videojuegos<small>Por año y plataforma</small></a></div>
+            </div>
+        </div>
+    </nav>
+    <header id="inicio">
+        <div>
+            <h1>BEN 10<span>UNIVERSE</span></h1>
+            <p>Explora todas las generaciones, transformaciones y aventuras del universo Ben 10.</p><a class="btn"
+                href="#omnitrix">Explorar universo</a> <a class="btn alt" href="#alienigenas">Descubrir
+                transformaciones</a>
+        </div>
+        <figure class="foto"><img id="dial-giro" src="img/dial.jpg" alt="Omnitrix girando"></figure>
+    </header>
+    <section id="omnitrix">
+        <h2>El Omnitrix</h2>
+        <p>Creado por Azmuth, guarda muestras de ADN de especies de toda la galaxia y permite a su portador
+            transformarse en ellas. Elige una transformación en el selector.</p>
+        <div class="panel">
+            <div id="omni"><img id="ov" src="img/reloj/heatblast.jpg" alt="Selector del Omnitrix">
+                <h3 id="nombre" aria-live="polite"></h3>
+                <div class="mandos"><button class="btn" id="ant" aria-label="Anterior">◀</button><button class="btn alt"
+                        id="trans">Transformar</button><button class="btn" id="sig" aria-label="Siguiente">▶</button>
+                </div>
+            </div>
+            <article id="ficha"></article>
+        </div>
+        <div id="tira"></div>
+        <div class="rejilla" id="versiones" style="scroll-margin-top:90px"></div>
+    </section>
+    <section id="alienigenas">
+        <h2>Base de datos alienígena</h2><input id="buscar" type="search"
+            placeholder="Busca por nombre, planeta o poder" aria-label="Buscar alienígena">
+        <div class="rejilla" id="aliens"></div>
+    </section>
+    <section id="personajes">
+        <h2>Personajes</h2>
+        <div class="rejilla" id="gente"></div>
+    </section>
+    <section id="series"><h2>Series y temporadas</h2><p>Cinco etapas de la franquicia, de las vacaciones originales al reinicio de 2016.</p><div id="serieVisor"></div><div id="serieTabs" role="tablist"></div></section>
+    <section id="peliculas"><h2>Películas y especiales</h2><p>Largometrajes, producciones de imagen real y especiales de la saga.</p><div class="flechas"><button class="btn alt" id="pa" aria-label="Anterior">◀</button><button class="btn alt" id="ps" aria-label="Siguiente">▶</button></div><div id="pelis"></div></section>
+    <section id="videojuegos"><h2>Videojuegos</h2><p id="jstats"></p><div class="filtros" id="filtros"></div><div id="juegos"></div></section>
+    <section id="cronologia">
+        <h2>Cronología del universo</h2>
+        <ol id="linea"></ol>
+    </section>
+    <footer>Enciclopedia de fans, no oficial. Ben 10 pertenece a sus propietarios.</footer>
+    <dialog id="modal">
+        <div></div>
+        <form method="dialog"><button class="btn">Cerrar</button></form>
+    </dialog>
+    <script src="js/datos.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
